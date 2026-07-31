@@ -1,3 +1,13 @@
+ps: to test vosky need to download the models just folow the instructions on vosky documentation
+
+
+
+vosky: https://github.com/alphacep/vosk-api/
+
+faster-whisper: https://github.com/SYSTRAN/faster-whisper
+
+whisper(dont on project, but refered in the docs): https://github.com/openai/whisper
+
 # Transcription models
 
 Three engines/approaches are used or considered in this project. This document

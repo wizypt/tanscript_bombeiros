@@ -28,6 +28,12 @@ source venv/bin/activate
 ```
 
 ## 3. Install dependencies
+folow the orginal updated instructions 
+
+vosky: https://github.com/alphacep/vosk-api/
+
+faster-whisper: https://github.com/SYSTRAN/faster-whisper
+
 
 The repository uses **Python 3** with these packages:
 
